@@ -1,0 +1,40 @@
+{
+  "name": "mc0de-accessibility-audit",
+  "version": "1.0.0",
+  "description": "Review static accessibility indicators on one final HTML page.",
+  "author": "mC0de",
+  "homepage": "https://mc0de.com/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ximoex/mc0de-accessibility-audit.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ximoex/mc0de-accessibility-audit/issues"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "type": "commonjs",
+  "main": "mc0de-accessibility-audit.cjs",
+  "bin": {
+    "mc0de-accessibility-audit": "./mc0de-accessibility-audit.cjs"
+  },
+  "scripts": {
+    "test": "node --test test.cjs"
+  },
+  "files": [
+    "mc0de-accessibility-audit.cjs",
+    "README.md",
+    "LICENSE.txt"
+  ],
+  "keywords": [
+    "mc0de",
+    "cli",
+    "nodejs",
+    "developer-tools",
+    "accessibility-audit",
+    "accessibility",
+    "audit"
+  ]
+}
